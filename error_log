@@ -1,0 +1,109 @@
+[03-Apr-2025 07:42:59 UTC] PHP Warning:  require(/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php): Failed to open stream: No such file or directory in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[03-Apr-2025 07:42:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/jcventures/ledger.jcventures.in/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[03-Apr-2025 07:43:03 UTC] PHP Warning:  require(/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php): Failed to open stream: No such file or directory in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[03-Apr-2025 07:43:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/jcventures/ledger.jcventures.in/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[03-Apr-2025 07:43:04 UTC] PHP Warning:  require(/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php): Failed to open stream: No such file or directory in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[03-Apr-2025 07:43:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/jcventures/ledger.jcventures.in/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/jcventures/ledger.jcventures.in/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/jcventures/ledger.jcventures.in/index.php on line 13
+[11-Apr-2025 14:11:32 UTC] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Database\QueryException" not found in /home1/jcventures/ledger.jcventures.in/app/Http/Controllers/AdminAuthController.php on line 16
+[11-Apr-2025 14:11:41 UTC] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Database\QueryException" not found in /home1/jcventures/ledger.jcventures.in/app/Http/Controllers/AdminAuthController.php on line 16
+[14-Apr-2025 07:27:29 UTC] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home1/jcventures/ledger.jcventures.in/app/Http/Controllers/AdminAuthController.php on line 16
+[14-Apr-2025 07:27:34 UTC] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Http\Request" not found in /home1/jcventures/ledger.jcventures.in/app/Http/Controllers/AdminAuthController.php on line 16
+[28-Jun-2025 07:58:52 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 07:58:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 07:58:58 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 07:58:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:29:47 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:29:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:29:53 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:29:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:30:07 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:30:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:30:09 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:30:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:40 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:45 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:49 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 08:31:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:08 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:12 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:17 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:16:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:48 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:56 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:57 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:23:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:16 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:26 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:47 UTC] PHP Warning:  require(/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php): Failed to open stream: No such file or directory in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
+[28-Jun-2025 10:24:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/softwares/public_html/samvridhi_dev/../samvridhi_dev/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/softwares/public_html/samvridhi_dev/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/softwares/public_html/samvridhi_dev/index.php on line 13
